@@ -59,7 +59,7 @@ Detail-oriented, curious **Quality Assurance Engineer** specializing in **test a
   <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="Postman" width="36" height="36"/>
 </p>
 
-<p><em>AI & Agents:</em> OpenAI Agent Mode (MCP), LLMs (prompt engineering, tool/function calling), AI‑assisted Playwright workflows</p>
+<p><em>AI & Agents:</em> Claude , GitHub Copilot (MCP), LLMs (prompt engineering, tool/function calling), AI‑assisted Playwright workflows</p>
 
 
 ---
@@ -69,9 +69,8 @@ Detail-oriented, curious **Quality Assurance Engineer** specializing in **test a
 - Built maintainable UI/API/integration automation; contract tests & topic checks for Kafka flows.
 - Integrated suites into CI/CD with parallelization, artifacts/reports, test-impact analysis & quality gates.
 - Managed test data (synthetic/anonymized), handled secrets via Azure Key Vault; DB setup (Azure SQL/PostgreSQL/Oracle).
-- Used App Insights/Monitor (KQL) for observability and faster RCA.
-- Measured performance (throughput, p95/p99), soak/stability; capacity planning.
-- Ran defect lifecycle: triage, RCA, verification, escape analysis & prevention.
+- Measured performance (throughput); capacity planning.
+- Ran defect lifecycle: triage, Root Cause Analysis, verification, escape analysis & prevention.
 
 ---
 
