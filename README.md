@@ -20,9 +20,9 @@ Detail-oriented, curious **Quality Assurance Engineer** specializing in **test a
 ### ✅ Skills
 - **E2E automation** across **UI** (Playwright, Selenide) and **API/Service** (Karate, Spring Boot Test) in **Kotlin/Java/TypeScript**.
 - **Kafka integration testing**: producer/consumer flows, offsets, DLQ, and contract checks.
-- **CI/CD**: GitHub Actions & Azure DevOps—parallel runs, artifacts/reports, flakiness control.
+- **CI/CD**: GitHub Actions & GitLab—parallel runs, artifacts/reports, flakiness control.
 - **Azure integration**: Key Vault (secrets), Azure SQL (test data), Monitor / Application Insights (KQL).
-- **Performance & load**: throughput and p95/p99 latency (e.g., with JMeter); bottleneck analysis & tuning.
+- **Performance & load**: throughput latency (e.g., with JMeter); bottleneck analysis.
 - **Test management**: strategy, plans, acceptance criteria, defect lifecycle; tight collaboration with Dev/PO/Operations.
 - **Manual & exploratory testing** on critical paths, UAT support, and release readiness.
 
@@ -31,10 +31,9 @@ Detail-oriented, curious **Quality Assurance Engineer** specializing in **test a
 
 ### 🤖 AI‑Integrated Test Automation
 - Applied **AI assistance with Playwright** via **MCP (Model Context Protocol)** to automate routine QA tasks and connect tools/data to test workflows.
-- Used **Agent Mode features** (tool use / function calling, retrieval, code actions) to **generate test scaffolds**, **self‑heal locators**, and **triage flaky tests**.
+- Used **Agent Mode features** (tool use / function calling, retrieval, code actions) to **generate test fixtures**, **self‑heal locators**, and **prevent flaky tests**.
 - Built **prompted RCA** pipelines: summarize failures, surface logs/metrics, and propose fixes with traceable context.
 - Generated **synthetic test data** safely; enforced privacy by design for non‑production datasets.
-- Documented **AI usage guidelines** (risk/benefit, human‑in‑the‑loop, reproducibility) for the team.
 
 > *Positioning:* Experienced in **AI‑integrated QA**; comfortable designing agent workflows around Playwright, CI, and observability.
 
@@ -85,6 +84,7 @@ Detail-oriented, curious **Quality Assurance Engineer** specializing in **test a
 ---
 
 <!-- Optional stats -->
+<!--
 <p>
   <img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=MehmettyQA&show_icons=true&layout=compact" alt="Top Languages" />
 </p>
@@ -92,6 +92,7 @@ Detail-oriented, curious **Quality Assurance Engineer** specializing in **test a
 <p>
   <img align="center" src="https://github-readme-stats.vercel.app/api?username=MehmettyQA&show_icons=true" alt="GitHub Stats" />
 </p>
+-->
 
 <p>
   <img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=MehmettyQA" alt="Streak Stats" />
