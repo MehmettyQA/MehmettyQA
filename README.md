@@ -93,9 +93,4 @@ Detail-oriented, curious **Quality Assurance Engineer** specializing in **test a
 </p>
 -->
 
-<p align="center">
-  <img
-    src="https://streak-stats.demolab.com?user=MehmettyQA&theme=github-dark-blue&hide_border=true"
-    alt="GitHub Streak"
-  />
-</p>
+![GitHub Streak](https://streak-stats.demolab.com?user=MehmettyQA)
