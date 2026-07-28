@@ -92,5 +92,6 @@ Detail-oriented, curious **Quality Assurance Engineer** specializing in **test a
   <img align="center" src="https://github-readme-stats.vercel.app/api?username=MehmettyQA&show_icons=true" alt="GitHub Stats" />
 </p>
 -->
-
+<!--
 ![GitHub Streak](https://streak-stats.demolab.com?user=MehmettyQA)
+-->
